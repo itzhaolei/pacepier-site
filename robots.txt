@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://itzhaolei.github.io/pacepier-site/sitemap.xml
